@@ -19,3 +19,11 @@ Requires Node.js 24 and npm. Run `npm ci`, `npm run test:types`, `npm run test:u
 Use the official Devvit CLI and a Reddit account authorized to develop apps. From this directory, run `npx devvit login`, then `npx devvit playtest` or `npx devvit playtest r/YOUR_TEST_SUBREDDIT`. Choose a small public subreddit you moderate. If no post appears on install, use the subreddit moderator menu item **Post today’s Murmur**. Complete a round in the post and verify judge access before collecting the actual app listing, test subreddit and game-post URLs. Keep the app private; a playtest does not require public app publication. Use `npx devvit upload` if a separate private upload is needed.
 
 This package is a fresh implementation of the original Murmur brief, not an export of the original Cursor project. It uses Reddit’s Devvit React starter (see LICENSE).
+
+
+## Live playtest
+
+The deployed Devvit app uses the slug `murmur-whispers`. The checked-in configuration comes from the pre-deployment source archive.
+
+- [Play Murmur on Reddit](https://www.reddit.com/r/murmur_whispers_dev/)
+- [Watch the demo](https://youtu.be/W2bIbRZMvDk)
